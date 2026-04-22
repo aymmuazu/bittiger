@@ -10,7 +10,7 @@ load_dotenv()
 app = Flask(__name__)
 application = app
 
-ALLOWED_ORIGINS = os.getenv("ALLOWED_ORIGINS", "http://127.0.0.1:8000")
+ALLOWED_ORIGINS = os.getenv("ALLOWED_ORIGINS", "https://bittiger.ajango.com.ng")
 
 CORS(app, origins=[ALLOWED_ORIGINS])
 
